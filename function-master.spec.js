@@ -13,6 +13,7 @@ describe("Be the Function Master", () => {
     };
 
     assert.deepEqual(objectValues(objectOne), ["one", "two"]);
+    //                    thing to test       expected output
     assert.deepEqual(objectValues(objectTwo), ["three", "four"]);
   });
 

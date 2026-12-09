@@ -4,8 +4,9 @@ describe("Be the Test Master", () => {
     let stringValue = "I am a string";
     let numberValue = 484;
 
-    assert.equal(stringValue, "???");
-    assert.equal(numberValue, "???");
+    assert.equal(stringValue, "I am a string");
+    //          thing to test  expected output
+    assert.equal(numberValue, 484);
   });
 
   // Test #2
@@ -14,12 +15,12 @@ describe("Be the Test Master", () => {
 
     function yay() {
       var inside_the_function = "can you see me?";
-      outside_the_function = inside_the_function;
+      outside_the_function = inside_the_function; // outside_the_function = "can you see me?" (copy)
     }
 
     yay();
 
-    assert.equal(outside_the_function, "???");
+    assert.equal(outside_the_function, "can you see me?");
   });
 
   // Test #3
